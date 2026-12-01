@@ -59,6 +59,9 @@ export const metadata = {
   alternates: {
     canonical: "https://pacostudios.org",
   },
+  verification: {
+    google: "eQoaAe1VdXckMTrVmCDoRow_0rrtYPPFmMweEJvclzQ",
+  },
   openGraph: {
     title: "Paco Studios | Web Design, Branding & UX/UI in Melbourne",
     description:
